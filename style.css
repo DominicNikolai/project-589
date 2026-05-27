@@ -16,7 +16,7 @@ html {
 }
 
 svg {
-  stroke: #C1003D;
+  stroke: #c1003d;
   fill: transparent;
   stroke-width: 8px;
   max-width: 100%;
@@ -24,7 +24,7 @@ svg {
 }
 
 .thin {
-  stroke: #60001E;
+  stroke: #60001e;
   fill: transparent;
   stroke-width: 3px;
 }
@@ -32,7 +32,7 @@ svg {
 text {
   font-family: 'Droid Sans Mono', monospace;
   font-size: 20px;
-  fill: #FF0050;
-  stroke: #FF0050;
+  fill: #ff0050;
+  stroke: #ff0050;
   stroke-width: 1px;
 }
