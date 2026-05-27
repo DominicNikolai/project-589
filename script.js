@@ -1,12 +1,10 @@
 const sin = v => -Math.sin((v / 180) * Math.PI);
 const cos = v => Math.cos((v / 180) * Math.PI);
-
 let degree = 0;
 let lastTime = null;
 
 const root = document.getElementById('app');
 
-// crear SVG raíz (esto faltaba)
 const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
 svg.setAttribute('width', '1020');
 svg.setAttribute('height', '240');
